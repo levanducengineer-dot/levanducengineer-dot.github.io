@@ -1,0 +1,30 @@
+{
+  "name": "V-UPS Pro – Tính chọn ắc quy VISION",
+  "short_name": "V-UPS Pro",
+  "description": "Tính chọn ắc quy VISION (axit chì VRLA & lithium REVO) cho UPS, xuất báo cáo PDF/Excel.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#D9232E",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
